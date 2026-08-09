@@ -30,3 +30,6 @@ logs/
 # Modeles de voix Piper : trop lourds pour GitHub, a retelecharger.
 # Voir README pour le lien de telechargement.
 voix/
+
+# Fichiers de l'IDE
+.idea
